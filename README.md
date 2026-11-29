@@ -4,7 +4,7 @@
   <p><strong>Prerequisite-aware course planner built with Next.js, TypeScript, and Auth.js.</strong></p>
   <p>
     Plan smarter. Graduate faster. Mapping your degree, one class at a time.
-  </br></br>Try it out: https://plan-it-planner.vercel.app
+  </br></br>Live demo: https://plan-it-planner.vercel.app | Source code: https://github.com/Yack-H-er413/Plan-it
   </p>
 </div>
 
