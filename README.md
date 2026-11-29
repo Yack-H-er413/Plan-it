@@ -1,6 +1,6 @@
 <div align="center">
   <img src="public/planit-logo.png" alt="Plan-it logo" width="110" />
-  <h1>Plan-it</h1>
+  <h1>Plan-it (Hack(H)er413 2026)</h1>
   <p><strong>Prerequisite-aware course planner built with Next.js, TypeScript, and Auth.js.</strong></p>
   <p>
     Plan smarter. Graduate faster. Mapping your degree, one class at a time.
